@@ -1,0 +1,26 @@
+#CityZEN
+
+CityZen is an idea of an open system  that was developed to help municipalities support creative unemployed people to gain some extra income, by selling their creations.
+
+The system consists of three levels:
+
+1. [**The bench**](https://github.com/ellak-monades-aristeias/cityZEN/tree/master/bench)
+
+The bench is the basic unit of the idea and is designed to enable its user to showcase different types of products.
+Main characteristics of this unit are
+* Its ability to be personalised by the users and help optimize the way different products can be displayed.
+* Low cost
+* Local production
+* The easy replacement of damaged parts 
+
+Pressing the title will open the folder with the 3d model and the source files that will enable you to reproduce specific modules, along with the detailed documentations that describe the way the sub-elements need to be assembled.
+
+
+2. [**The cash register**](https://github.com/ellak-monades-aristeias/cityZEN/tree/master/cash%20register)
+
+The cash register enables the curation of the system, reassuring the correct use by all involved parties (municipality and user)
+
+3. [**The service description**](https://github.com/ellak-monades-aristeias/cityZEN/tree/master/service)
+
+In this specific project, additionally to the design of a construction to support the showcase of the products,  the design of the infrastructure that would support a system like that was envisioned. More specifically, in the folder that is linked to the title of this section, a description of how the proposed system could function within the municipality is illustrated in a storyboard. Furthermore a map of the communication of the subelements that support the system can be found
+
