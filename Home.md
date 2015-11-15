@@ -24,3 +24,6 @@ The system consists of three levels:
 3. [**The service description**](https://github.com/ellak-monades-aristeias/cityZEN/tree/master/service)
 
     In this specific project, additionally to the design of the construction for product showcasing,  the design of the infrastructure required to support the system was envisioned. More specifically, in the folder that is linked to the title of this section, a description of how the proposed system could function within the municipality is illustrated in a storyboard. Furthermore, the proposed interaction (which consist of two parts: the webservice and the cash register screen) is described. In the folder the designs of the two interfaces and the description of their contribution to the system can be found .
+
+
+the model can also be found at [GRABCAD](https://grabcad.com/library/cityzen-1/details?folder_id=1437096)
